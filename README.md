@@ -4,6 +4,8 @@ I built a small Windows domain on my own PC to practise the work IT support and 
 
 **Skills:** Windows Server 2025 · Active Directory Domain Services · DNS · DHCP · Group Policy · NTFS and share permissions · PowerShell · Hyper-V · Windows 11 Enterprise · troubleshooting
 
+**One-page summary:** [Hyper-V Active Directory Home Lab (PDF)](https://anandansomasundaram.github.io/files/HyperV-Active-Directory-Lab-Summary.pdf)
+
 ## Lab design
 
 ```mermaid
